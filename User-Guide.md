@@ -29,6 +29,3 @@ To Run the Simulation - Once you have successfully loaded a legible file, select
 > <img width="full" alt="image" src="https://github.com/hughjsmith/flightsimulator/assets/61617034/4687c2b4-6572-412f-b0dc-6a73dbcab7b2">
 
 
-**For questions and feedback on our Flight Simulator, email [capitalcodesynidate@hughjsmith.com](mailto:capitalcodesynidate@hughjsmith.com) **
-**Thanks**
-
