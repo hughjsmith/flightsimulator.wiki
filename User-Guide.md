@@ -2,7 +2,7 @@
 
 ***
 
-<img width="57" alt="image" src="https://github.com/hughjsmith/flightsimulator/assets/61617034/c9f31c65-4e05-41c2-9832-bf70ae8b2074">
+<img width="Full" alt="image" src="https://github.com/hughjsmith/flightsimulator/assets/61617034/c9f31c65-4e05-41c2-9832-bf70ae8b2074">
 
 ***
 
