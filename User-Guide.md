@@ -1,6 +1,11 @@
-## # Welcome to the flight simulator wiki!
+## # Welcome to the flight simulator User Guide!
 
 ***
+
+<img width="57" alt="image" src="https://github.com/hughjsmith/flightsimulator/assets/61617034/c9f31c65-4e05-41c2-9832-bf70ae8b2074">
+
+***
+
 
 Welcome to our Flight Simulator app, User Guide. Here, you will find a step-by-step guide on how to use the Flight Simulator.
 
